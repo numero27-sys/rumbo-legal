@@ -19,7 +19,7 @@
 </head>
 <body>
   <h1>Política de Privacidad de Rumbo</h1>
-  <p class="updated">Última actualización: 5 de julio de 2026</p>
+  <p class="updated">Última actualización: 6 de julio de 2026</p>
 
   <p>Esta Política de Privacidad describe cómo «Rumbo» (en adelante «la aplicación», «nosotros») recopila, utiliza y protege tu información.</p>
 
@@ -30,8 +30,8 @@
   <p>La aplicación ofrece un asistente financiero con tres modalidades, que elegís vos:</p>
   <ul>
     <li><strong>Motor determinista (por defecto):</strong> todos los cálculos y consejos se generan en tu dispositivo, sin conexión. Ningún dato sale de tu equipo.</li>
-    <li><strong>IA local (on-device):</strong> si descargás el modelo de IA local, el procesamiento de lenguaje también ocurre íntegramente en tu dispositivo, sin conexión. Ningún dato sale de tu equipo.</li>
-    <li><strong>IA en la nube (opcional, con tu consentimiento explícito):</strong> si activás este modo, tus preguntas al asesor y un resumen agregado de tu situación financiera (por ejemplo, totales y porcentajes; nunca el detalle crudo de tus transacciones ni identificadores personales) se envían cifrados a nuestro servidor, que los reenvía a un proveedor de IA de terceros únicamente para generar la respuesta. El procesamiento es <strong>efímero</strong>: no almacenamos tus preguntas ni tus datos en el servidor, no los usamos para entrenar modelos y no los compartimos con nadie más. Al usar esta función, el procesamiento queda además sujeto a la política de privacidad del proveedor de IA. Podés desactivar este modo cuando quieras desde Ajustes.</li>
+    <li><strong>IA local (on-device):</strong> si elegís este modo, la aplicación descarga <strong>una única vez</strong> un modelo de lenguaje (Llama 3.2 de Meta) desde un repositorio público alojado en <strong>Hugging Face</strong>; esa descarga es una conexión estándar de archivos que <strong>no incluye ningún dato financiero tuyo</strong>. A partir de ahí, todo el procesamiento de lenguaje ocurre íntegramente en tu dispositivo, sin conexión: ningún dato sale de tu equipo.</li>
+    <li><strong>IA en la nube (opcional, con tu consentimiento explícito):</strong> si activás este modo, tus preguntas al asesor y un resumen agregado de tu situación financiera (por ejemplo, totales y porcentajes; nunca el detalle crudo de tus transacciones ni identificadores personales) se envían cifrados a <strong>nuestro servidor, alojado en Render</strong> (Render Services, Inc., EE.&nbsp;UU.), que los reenvía a través de <strong>OpenRouter</strong> (OpenRouter, Inc.) al modelo de inteligencia artificial de terceros configurado — actualmente <strong>GPT-4o mini de OpenAI</strong>; podemos cambiarlo por modelos equivalentes de otros proveedores (por ejemplo DeepSeek, Google o Meta) — únicamente para generar la respuesta. De nuestro lado el procesamiento es <strong>efímero</strong>: no almacenamos tus preguntas ni tus datos, no los usamos para entrenar modelos y no los compartimos con nadie más. Los proveedores mencionados pueden retener los datos <strong>temporalmente</strong> (en general hasta ~30 días) solo para prevención de abuso, sin usarlos para entrenar sus modelos, conforme a sus políticas: <a href="https://render.com/privacy">Render</a>, <a href="https://openrouter.ai/privacy">OpenRouter</a> y <a href="https://openai.com/policies/row-privacy-policy/">OpenAI</a>. Tené en cuenta que estos servidores están fuera de tu país (principalmente en EE.&nbsp;UU.), por lo que el uso de este modo implica una <strong>transferencia internacional de datos</strong>. Podés desactivarlo cuando quieras desde Ajustes.</li>
   </ul>
   <p>En todos los casos, los montos y cálculos que ves en la aplicación los produce el motor determinista local: la IA solo redacta explicaciones.</p>
 
@@ -43,7 +43,7 @@
   </ul>
 
   <h2>4. Compartir información</h2>
-  <p>No vendemos, alquilamos ni divulgamos tu información personal. El único caso en el que datos salen de tu dispositivo es el modo «IA en la nube» descripto en la sección 2, que es opcional, requiere tu consentimiento explícito dentro de la aplicación y es efímero.</p>
+  <p>No vendemos, alquilamos ni divulgamos tu información personal. El único caso en el que datos salen de tu dispositivo es el modo «IA en la nube» descripto en la sección 2, que es opcional, requiere tu consentimiento explícito dentro de la aplicación y es efímero. Los únicos destinatarios en ese caso son los proveedores que hacen funcionar esa cadena: <strong>Render</strong> (alojamiento de nuestro servidor), <strong>OpenRouter</strong> (enrutamiento hacia el modelo) y el <strong>proveedor del modelo de IA</strong> vigente (hoy OpenAI), en los términos de la sección 2.</p>
 
   <h2>5. Eliminación de datos</h2>
   <p>Como tus datos viven en tu dispositivo, podés eliminarlos por completo desinstalando la aplicación o usando «Borrar datos» en los ajustes de Android. No conservamos ninguna copia.</p>
